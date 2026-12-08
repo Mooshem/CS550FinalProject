@@ -1,0 +1,14 @@
+/Users/cashlimberg/Homework/cs550/final_project/MeshScaling/Project_implementation/build/CMakeFiles/learnply2.dir
+/Users/cashlimberg/Homework/cs550/final_project/MeshScaling/Project_implementation/build/CMakeFiles/edit_cache.dir
+/Users/cashlimberg/Homework/cs550/final_project/MeshScaling/Project_implementation/build/CMakeFiles/rebuild_cache.dir
+/Users/cashlimberg/Homework/cs550/final_project/MeshScaling/Project_implementation/build/glfw-3.5.1/CMakeFiles/edit_cache.dir
+/Users/cashlimberg/Homework/cs550/final_project/MeshScaling/Project_implementation/build/glfw-3.5.1/CMakeFiles/rebuild_cache.dir
+/Users/cashlimberg/Homework/cs550/final_project/MeshScaling/Project_implementation/build/glfw-3.5.1/src/CMakeFiles/glfw.dir
+/Users/cashlimberg/Homework/cs550/final_project/MeshScaling/Project_implementation/build/glfw-3.5.1/src/CMakeFiles/update_mappings.dir
+/Users/cashlimberg/Homework/cs550/final_project/MeshScaling/Project_implementation/build/glfw-3.5.1/src/CMakeFiles/edit_cache.dir
+/Users/cashlimberg/Homework/cs550/final_project/MeshScaling/Project_implementation/build/glfw-3.5.1/src/CMakeFiles/rebuild_cache.dir
+/Users/cashlimberg/Homework/cs550/final_project/MeshScaling/Project_implementation/build/glm/CMakeFiles/edit_cache.dir
+/Users/cashlimberg/Homework/cs550/final_project/MeshScaling/Project_implementation/build/glm/CMakeFiles/rebuild_cache.dir
+/Users/cashlimberg/Homework/cs550/final_project/MeshScaling/Project_implementation/build/glm/glm/CMakeFiles/glm.dir
+/Users/cashlimberg/Homework/cs550/final_project/MeshScaling/Project_implementation/build/glm/glm/CMakeFiles/edit_cache.dir
+/Users/cashlimberg/Homework/cs550/final_project/MeshScaling/Project_implementation/build/glm/glm/CMakeFiles/rebuild_cache.dir

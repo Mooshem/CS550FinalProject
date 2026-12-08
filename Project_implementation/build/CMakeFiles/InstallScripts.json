@@ -1,0 +1,11 @@
+{
+	"InstallScripts" : 
+	[
+		"/Users/cashlimberg/Homework/cs550/final_project/MeshScaling/Project_implementation/build/cmake_install.cmake",
+		"/Users/cashlimberg/Homework/cs550/final_project/MeshScaling/Project_implementation/build/glfw-3.5.1/cmake_install.cmake",
+		"/Users/cashlimberg/Homework/cs550/final_project/MeshScaling/Project_implementation/build/glfw-3.5.1/src/cmake_install.cmake",
+		"/Users/cashlimberg/Homework/cs550/final_project/MeshScaling/Project_implementation/build/glm/cmake_install.cmake",
+		"/Users/cashlimberg/Homework/cs550/final_project/MeshScaling/Project_implementation/build/glm/glm/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
