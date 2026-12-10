@@ -38,11 +38,37 @@ python tools\evaluate_meshes.py --model bunny
 
 The script creates (run `--model happy` after evaluating Happy Buddha):
 
+### Python evaluation (Anaconda Prompt)
+
+Activate your existing environment, navigate to this **same** project directory, then execute:
+
+```cmd
+conda activate lidar
+python tools\evaluate_meshes.py --model happy
+```
+
+Default: **30,000 samples per surface, five independent sampling repetitions, seed 550**. To change this:
+
+```cmd
+python tools\evaluate_meshes.py --model happy --samples 50000 --repeats 10 --seed 550
+```
+
 - `results/qem_evaluation.csv` with sampled bidirectional Chamfer distance, sampled Hausdorff maximum, sampled RMS, normalized error relative to original bounding-box diagonal, and mesh topology statistics (boundary edges, nonmanifold edges, duplicate/degenerate faces, watertightness, winding consistency and components).
 - `results/bunny_runtime_vs_reduction.png`, `bunny_chamfer_vs_reduction.png`, `bunny_hausdorff_vs_reduction.png`.
 - `results/bunny_comparison_wireframe.png`, `bunny_comparison_silhouette.png`, combining the 0/25/50/75/90% screenshots generated from OpenGL.
 
 **Metric limitations:** Errors are estimated using 30,000 uniformly sampled surface points on each mesh and nearest-neighbor distances; `sampled_hausdorff` is not an exact Hausdorff bound. Sampling produces a nonzero baseline at 0% because the independent sample sets differ. Do not claim geometric error is exactly zero based on this estimate. The PNG comparison panels represent rendered screenshots generated on your system, not synthetic predicted mesh appearances.
+
+## Outputs in `results/`
+
+- `happy_qem_runtime.csv`: timing **mean, standard deviation, min, max, number of repetitions** and target/actual counts.
+- `happy_qem_runtime_repeats.csv`: all five individual measured runs per level.
+- `happy_reduction_0.ply`, `happy_reduction_25.ply`, ... `happy_reduction_90.ply`.
+- `happy_reduction_XX_shaded.bmp`, `_wireframe.bmp`, `_silhouette.bmp`: five levels with consistent view and original model transform.
+- `happy_qem_evaluation.csv`: counts, timing summary, geometric error mean/std, topology checks.
+- `happy_qem_sampling_repeats.csv`: individual geometry error estimates.
+- `happy_runtime_vs_reduction.png`, `happy_chamfer_vs_reduction.png`, `happy_hausdorff_vs_reduction.png`: charts with standard deviation error bars.
+- `happy_comparison_shaded.png`, `happy_comparison_wireframe.png`, `happy_comparison_silhouette.png`: aligned visual comparison panels.
 
 ## Important changes and safeguards
 
